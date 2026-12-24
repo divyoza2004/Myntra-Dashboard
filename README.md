@@ -15,6 +15,13 @@ Users can interact with the dashboard using dynamic filters to analyze sales and
 
 ---
 
+
+## ▶ Demo Video
+
+<a href="https://drive.google.com/file/d/1-AYlQrhhJ8FVsd5a9NMaMFJCh0fiXvlu/view?usp=sharing" target="_blank" rel="noopener noreferrer">
+  <img src="https://img.shields.io/badge/▶-Watch%20Demo%20Video-181717?style=for-the-badge&logo=github&logoColor=white" alt="Watch Demo Video" />
+</a>
+
 ## 2. Project Objective
 
 The main objective of this project is to analyze Myntra's sales and product data and convert raw data into meaningful business insights.
