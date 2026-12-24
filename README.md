@@ -542,6 +542,11 @@ Overall, this project demonstrates how data analytics and visualization can supp
 
 ---
 
+## Output 
+<img width="1315" height="744" alt="image" src="https://github.com/user-attachments/assets/3efb56bd-7e99-442c-9261-7044ff6b3aaa" /> <br> 
+<img width="1326" height="745" alt="image" src="https://github.com/user-attachments/assets/817258b5-27c4-418f-acbc-6e62e20d5805" /> <br>
+<img width="1325" height="731" alt="image" src="https://github.com/user-attachments/assets/bb9b72f0-4de2-4be3-a73e-9e66fdecc3a5" />
+
 ## Project Summary
 
 | Particular | Description |
