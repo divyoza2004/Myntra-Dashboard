@@ -1,4 +1,4 @@
-# Myntra-Dashboard# Myntra Sales & Product Analytics Dashboard
+# Myntra Sales & Product Analytics Dashboard
 
 ## 1. Project Overview
 
